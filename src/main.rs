@@ -1,6 +1,10 @@
+use clap::Parser;
 use thiserror::Error;
 
+mod cli;
+
 fn main() -> Result<(), RootError> {
+    let _cli = cli::Cli::parse();
     Ok(())
 }
 
