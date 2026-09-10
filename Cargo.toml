@@ -10,6 +10,3 @@ serde = { version = "1", features = ["derive"] }
 serde_yaml = "0.9"
 tabled = "0.17"
 owo-colors = "4"
-
-
-
